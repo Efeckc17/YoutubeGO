@@ -15,9 +15,7 @@
 
 ## Payments
 
-If you're building projects in regions where services like PayPal or Stripe are restricted, I built a separate solution:
-
-**PayCow** — accept payments using ERC-20/ TRC-20 , without relying on traditional platforms.
+PayCow is a non-custodial crypto payment and digital commerce platform that combines payment processing, digital product delivery, hosted storefronts, a marketplace, and creator donations in one ecosystem.
 
 https://paycow.net
  
